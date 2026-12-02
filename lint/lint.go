@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/speakeasy-api/sdk-gen-config/workspace"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 const (
