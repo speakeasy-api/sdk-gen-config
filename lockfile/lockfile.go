@@ -3,7 +3,7 @@ package lockfile
 import (
 	"github.com/google/uuid"
 	"github.com/speakeasy-api/openapi/sequencedmap"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 const (
