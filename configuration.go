@@ -75,6 +75,7 @@ type Fixes struct {
 	SharedNestedComponentsJan2026        bool           `yaml:"sharedNestedComponentsJan2026" description:"Fixes component naming when the same schema is referenced in multiple places within nested structures, ensuring consistent naming based on the original component definition"`
 	NameOverrideFeb2026                  bool           `yaml:"nameOverrideFeb2026" description:"Prevents component-level x-speakeasy-name-override from affecting parent names when referencing schema via $ref or hoisting allOf extensions"`
 	OpenSingleValueEnumsOct2026          bool           `yaml:"openSingleValueEnumsOct2026" description:"Opens single-value enums used in responses when forwardCompatibleEnumsByDefault is enabled, so unknown values decode instead of failing; enums that act as union discriminator tags stay closed"`
+	BinaryContentMediaTypeDec2026        bool           `yaml:"binaryContentMediaTypeDec2026" description:"Generates file and stream types for string schemas that describe binary content with contentMediaType and no format or contentEncoding, in multipart/form-data properties and raw request and response bodies, the same as format: binary"`
 	AdditionalProperties                 map[string]any `yaml:",inline" jsonschema:"-"` // Captures any additional properties that are not explicitly defined for backwards/forwards compatibility
 }
 
@@ -656,6 +657,12 @@ func GetGenerationDefaults(newSDK bool) []SDKGenConfigField {
 			Required:     false,
 			DefaultValue: ptr(newSDK),
 			Description:  pointer.From("Opens single-value enums used in responses when forwardCompatibleEnumsByDefault is enabled, so unknown values decode instead of failing; enums that act as union discriminator tags stay closed"),
+		},
+		{
+			Name:         "fixes.binaryContentMediaTypeDec2026",
+			Required:     false,
+			DefaultValue: ptr(newSDK),
+			Description:  pointer.From("Generates file and stream types for string schemas that describe binary content with contentMediaType and no format or contentEncoding, in multipart/form-data properties and raw request and response bodies, the same as format: binary"),
 		},
 		{
 			Name:         "versioningStrategy",

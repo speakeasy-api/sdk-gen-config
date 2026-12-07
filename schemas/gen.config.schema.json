@@ -38,6 +38,10 @@
       "additionalProperties": true,
       "description": "Fixes applied to the SDK generation",
       "properties": {
+        "binaryContentMediaTypeDec2026": {
+          "description": "Generates file and stream types for string schemas that describe binary content with contentMediaType and no format or contentEncoding, in multipart/form-data properties and raw request and response bodies, the same as format: binary",
+          "type": "boolean"
+        },
         "nameOverrideFeb2026": {
           "description": "Prevents component-level x-speakeasy-name-override from affecting parent names when referencing schema via $ref or hoisting allOf extensions",
           "type": "boolean"
