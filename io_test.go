@@ -68,6 +68,7 @@ func TestLoad_Success(t *testing.T) {
 							SharedNestedComponentsJan2026:        true,
 							NameOverrideFeb2026:                  true,
 							OpenSingleValueEnumsOct2026:          true,
+							BinaryContentMediaTypeDec2026:        true,
 						},
 						Auth: &Auth{
 							OAuth2ClientCredentialsEnabled: true,
@@ -335,6 +336,7 @@ func TestLoad_Success(t *testing.T) {
 							SharedNestedComponentsJan2026:        true,
 							NameOverrideFeb2026:                  true,
 							OpenSingleValueEnumsOct2026:          true,
+							BinaryContentMediaTypeDec2026:        true,
 						},
 						Auth: &Auth{
 							OAuth2ClientCredentialsEnabled: true,
@@ -406,6 +408,7 @@ func TestLoad_Success(t *testing.T) {
 							SharedNestedComponentsJan2026:        true,
 							NameOverrideFeb2026:                  true,
 							OpenSingleValueEnumsOct2026:          true,
+							BinaryContentMediaTypeDec2026:        true,
 						},
 						Auth: &Auth{
 							OAuth2ClientCredentialsEnabled: true,
