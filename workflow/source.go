@@ -11,7 +11,7 @@ import (
 	"github.com/a8m/envsubst"
 	"github.com/speakeasy-api/sdk-gen-config/workspace"
 	jsg "github.com/swaggest/jsonschema-go"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // Ensure you update schema/workflow.schema.json on changes
